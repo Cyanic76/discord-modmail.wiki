@@ -1,0 +1,46 @@
+# Errors you can encounter
+
+Use `CTRL+F` shortcut to find what you are looking for, or `Find in page` if you're using Chrome or Firefox on Android.
+
+## Bot doesn't delete or create channels
+
+Give Administrator permission to your bot.
+
+Related issues: [#4](https://github.com/Cyanic76/discord-modmail/issues/4)
+
+## MessageEmbed is not a constructor
+
+Update discord.js to 12.4.1
+
+Related issues: [#7](https://github.com/Cyanic76/discord-modmail/issues/7)
+
+## Where do I put my token?
+
+1. Add `TOKEN=My token` in a `process.env` file and use `client.login(process.env.TOKEN)`.
+2. Put your token in the `config.json` file.
+
+Related issues: [#8](https://github.com/Cyanic76/discord-modmail/issues/8)
+
+## Could not locate binding files
+
+Be sure to try starting your bot between every command, in case a solution works.
+
+- Open command prompt **with admin rights**, no VS Code or Powershell.
+- Run `npm init`.
+- Run `npm rebuild quick.db`.
+- Run `npm rebuild better-sqlite3`.
+- Run `npm uninstall quick.db`.
+- Run `npm install quick.db`.
+
+Related:
+[1](https://support.glitch.com/t/error-could-not-locate-the-bindings-file-using-quick-db/19643/14)
+[2](https://duckduckgo.com/?q=npm+quick.db+could+not+locate+binding+files)
+
+## Node can't find Python
+
+Related:
+[1](https://github.com/nodejs/node-gyp#installation)
+
+## Your problem hasn't been referenced here?
+
+[Open a new issue.](https://github.com/Cyanic76/discord-modmail/issues/new)
