@@ -40,6 +40,8 @@ Related:
 
 Related:
 [1](https://github.com/nodejs/node-gyp#installation)
+[2](https://duckduckgo.com/?q=Node-gyp+should+be+able+to+find+and+use+Python)
+[3](https://stackoverflow.com/questions/41758429/cant-find-python-executable-with-node-gyp-rebuild-when-installing-with-npm)
 
 ## Your problem hasn't been referenced here?
 
