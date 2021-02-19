@@ -43,6 +43,10 @@ Related:
 [2](https://duckduckgo.com/?q=Node-gyp+should+be+able+to+find+and+use+Python)
 [3](https://stackoverflow.com/questions/41758429/cant-find-python-executable-with-node-gyp-rebuild-when-installing-with-npm)
 
+## `await` not valid outside of `async` functions
+
+You have to add an `await` [here](https://github.com/Cyanic76/discord-modmail/blob/master/bot.js#L14).
+
 ## Your problem hasn't been referenced here?
 
 [Open a new issue.](https://github.com/Cyanic76/discord-modmail/issues/new)
