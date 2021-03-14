@@ -49,7 +49,19 @@ You have to add an `await` [here](https://github.com/Cyanic76/discord-modmail/bl
 
 ## `better-sqlite3` or `quick.db` can't be installed
 
-See [#14](https://github.com/Cyanic76/discord-modmail/issues/14).
+Try the following:
+- Remove `better-sqlite3` and `quick.db` folders from `node_modules` then run `npm install`.
+- Run `npm rebuild`.
+- Remove the entire `node_modules` folder and run `npm install`.
+- Update your node and npm versions.
+- Reinstall npm and node.
+If nothing works, make sure you ran these commands as admin or root. Else, check the related websites and issues below.
+
+Related:
+[1](https://github.com/JoshuaWise/better-sqlite3/blob/master/docs/troubleshooting.md)
+[2](https://github.com/lorencerri/quick.db/issues/200)
+[#12](https://github.com/Cyanic76/discord-modmail/issues/12)
+[#14](https://github.com/Cyanic76/discord-modmail/issues/14)
 
 ## Your problem hasn't been referenced here?
 
