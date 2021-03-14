@@ -60,6 +60,9 @@ If nothing works, make sure you ran these commands as admin or root. Else, check
 Related:
 [1](https://github.com/JoshuaWise/better-sqlite3/blob/master/docs/troubleshooting.md)
 [2](https://github.com/lorencerri/quick.db/issues/200)
+[3](https://github.com/JoshuaWise/better-sqlite3/issues/397)
+[4](https://stackoverflow.com/questions/65859924/cant-get-better-sqlite3-installed-on-my-raspberry-pi)
+[5](https://github.com/nodejs/node-gyp#installation)
 [#12](https://github.com/Cyanic76/discord-modmail/issues/12)
 [#14](https://github.com/Cyanic76/discord-modmail/issues/14)
 
