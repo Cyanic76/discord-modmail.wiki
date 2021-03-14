@@ -47,6 +47,10 @@ Related:
 
 You have to add an `await` [here](https://github.com/Cyanic76/discord-modmail/blob/master/bot.js#L14).
 
+## `better-sqlite3` or `quick.db` can't be installed
+
+See [#14](https://github.com/Cyanic76/discord-modmail/issues/14).
+
 ## Your problem hasn't been referenced here?
 
-[Open a new issue.](https://github.com/Cyanic76/discord-modmail/issues/new)
+[Open a new issue](https://github.com/Cyanic76/discord-modmail/issues/new).
