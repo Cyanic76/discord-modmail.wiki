@@ -14,34 +14,27 @@ Make sure of the following:
 You may try to do the following:
 
 - Regenerate the **Bot** token.
-- Replace the `client.login(process.env.TOKEN)` line in the [bot.js](https://github.com/Cyanic76/discord-modmail/blob/master/bot.js) file by `client.login("YOUR_TOKEN_HERE")`.
+- Replace the `client.login(process.env.TOKEN)` line in the [bot.js](https://github.com/Cyanic76/discord-modmail/blob/master/bot.js) file by `client.login("YOUR_TOKEN_HERE")`, if it's the right token.
 
-Related issues: [#8](https://github.com/Cyanic76/discord-modmail/issues/8)
+Related: [#8](https://github.com/Cyanic76/discord-modmail/issues/8)
 
 ## Bot doesn't delete or create channels
 
 Give Administrator permission to your bot.
 
-Related issues: [#4](https://github.com/Cyanic76/discord-modmail/issues/4)
+Related: [#4](https://github.com/Cyanic76/discord-modmail/issues/4)
 
 ## MessageEmbed is not a constructor
 
 Update discord.js to 12.4.1
 
-Related issues: [#7](https://github.com/Cyanic76/discord-modmail/issues/7)
-
-## Where do I put my token?
-
-1. Add `TOKEN=My token` in a `process.env` file and use `client.login(process.env.TOKEN)`.
-2. Put your token in the `config.json` file.
-
-Related issues: [#8](https://github.com/Cyanic76/discord-modmail/issues/8)
+Related: [#7](https://github.com/Cyanic76/discord-modmail/issues/7)
 
 ## Could not locate binding files
 
 Be sure to try starting your bot between every command, in case a solution works.
 
-- Open command prompt **with admin rights**, no VS Code or Powershell.
+- Open command prompt **with admin rights**, no VS Code or PowerShell.
 - Run `npm init`.
 - Run `npm rebuild quick.db`.
 - Run `npm rebuild better-sqlite3`.
