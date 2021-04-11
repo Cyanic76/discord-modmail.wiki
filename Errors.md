@@ -75,6 +75,6 @@ Related:
 [#12](https://github.com/Cyanic76/discord-modmail/issues/12)
 [#14](https://github.com/Cyanic76/discord-modmail/issues/14)
 
-## Your problem hasn't been referenced here?
+## Can't find your issue?
 
-[Open a new issue](https://github.com/Cyanic76/discord-modmail/issues/new).
+Feel free to [open a new issue](https://github.com/Cyanic76/discord-modmail/issues/new) and report the problem.
