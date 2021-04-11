@@ -2,6 +2,22 @@
 
 Use `CTRL+F` shortcut to find what you are looking for, or `Find in page` if you're using Chrome or Firefox on Android.
 
+## Invalid token
+
+Discord's API says your token is invalid and your bot can not start?
+
+Make sure of the following:
+
+- You must put the token in the [process.env](https://github.com/Cyanic76/discord-modmail/blob/master/process.env) file right after `TOKEN=` and in the same line (1).
+- The token Discord has given you is the **Bot** token, not the Application token.
+
+You may try to do the following:
+
+- Regenerate the **Bot** token.
+- Replace the `client.login(process.env.TOKEN)` line in the [bot.js](https://github.com/Cyanic76/discord-modmail/blob/master/bot.js) file by `client.login("YOUR_TOKEN_HERE")`.
+
+Related issues: [#8](https://github.com/Cyanic76/discord-modmail/issues/8)
+
 ## Bot doesn't delete or create channels
 
 Give Administrator permission to your bot.
