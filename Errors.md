@@ -2,6 +2,15 @@
 
 Use `CTRL+F` shortcut to find what you are looking for, or `Find in page` if you're using Chrome or Firefox on Android.
 
+## Can't read property 'send' of null
+
+Please [open a new issue](https://github.com/Cyanic76/discord-modmail/issues/new).
+
+Related:
+[#9](https://github.com/Cyanic76/discord-modmail/issues/9)
+[#13](https://github.com/Cyanic76/discord-modmail/issues/13)
+[#15](https://github.com/Cyanic76/discord-modmail/issues/15)
+
 ## Invalid token
 
 Discord's API says your token is invalid and your bot can not start?
