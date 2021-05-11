@@ -35,7 +35,7 @@ Related: [#4](https://github.com/Cyanic76/discord-modmail/issues/4)
 
 ## MessageEmbed is not a constructor
 
-Update discord.js to 12.4.1
+The required version for discord.js is 12.4.1. You can't run the bot on discord.js 11.x releases.
 
 Related: [#7](https://github.com/Cyanic76/discord-modmail/issues/7)
 
@@ -43,12 +43,9 @@ Related: [#7](https://github.com/Cyanic76/discord-modmail/issues/7)
 
 Be sure to try starting your bot between every command, in case a solution works.
 
-- Open command prompt **with admin rights**, no VS Code or PowerShell.
-- Run `npm init`.
-- Run `npm rebuild quick.db`.
-- Run `npm rebuild better-sqlite3`.
-- Run `npm uninstall quick.db`.
-- Run `npm install quick.db`.
+Open command prompt **with admin rights**, no VS Code or PowerShell, run `npm init`, `npm rebuild quick.db`, `npm rebuild better-sqlite3`. 
+
+In case `quick.db` is having a problem, reinstall it by running `npm uninstall quick.db` and `npm install quick.db`.
 
 Related:
 [1](https://support.glitch.com/t/error-could-not-locate-the-bindings-file-using-quick-db/19643/14)
@@ -65,9 +62,11 @@ Related:
 
 You have to add an `await` [here](https://github.com/Cyanic76/discord-modmail/blob/master/bot.js#L14).
 
+*This issue should now be fixed.*
+
 ## `better-sqlite3` or `quick.db` can't be installed
 
-Try the following:
+Try **one** of the following:
 - Remove `better-sqlite3` and `quick.db` folders from `node_modules` then run `npm install`.
 - Run `npm rebuild`.
 - Remove the entire `node_modules` folder and run `npm install`.
