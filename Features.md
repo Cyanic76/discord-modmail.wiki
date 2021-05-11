@@ -9,6 +9,7 @@ This Discord.Js modmail has the following features.
 - __10-seconds__ timeout before deleting channel after ending a thread.
 - __Notify the thread author__ when pausing, unpausing and closing a ticket.
 - Get the __User ID__
+- __Multiple moderator roles!__ If you have more than 1 role (like Mod and Support teams), you can now add all of them in an Array. Learn more [here](https://github.com/Cyanic76/discord-modmail/wiki/Installation).
 - __Logs!__ Your bot can now send the following logs to a [specific channel](https://github.com/Cyanic76/discord-modmail/blob/master/config.json#L3).
     - Blocked users
     - Closed tickets
