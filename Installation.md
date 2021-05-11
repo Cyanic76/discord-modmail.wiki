@@ -1,23 +1,14 @@
-# How to install discord-modmail
+# Get the modmail up and running.
 
-## 1.
-[Clone this repo](https://github.com/Cyanic76/discord-modmail/archive/master.zip).
+First of all, [download the code](https://github.com/Cyanic76/discord-modmail/archive/master.zip), [node and npm](https://nodejs.org/en/download).
 
-## 2.
-[Download and install node](https://nodejs.org/en/download/) and npm.
+Then unzip the code where you want to and run the following command:
+- `npm install`
 
-## 3.
-Run the following commands:
-- `npm install discord.js`
-- `npm install quick.db`
+Once you're done, don't start the bot yet and set custom values in the [config.json](https://github.com/Cyanic76/discord-modmail/blob/master/config.json) so your bot knows where to send logs, create threads, what permissions to set up and everything.
 
-## 4.
-Copy the [modmail code](https://github.com/Cyanic76/discord-modmail/blob/master/bot.js#L13) into your bot's main file.
+**The mod role object in the config file is an Array.** You have to add roles in the following format: `["ID", "ID"]`.
 
-Set custom values for the [config.json](https://github.com/Cyanic76/discord-modmail/blob/master/config.json) file so your bot knows where to send logs, create threads and everything.
-
-## 5.
 Paste your bot's token in the [process.env](https://github.com/Cyanic76/discord-modmail/blob/master/process.env) file.
 
-## 6.
-Start your bot with `node bot.js` (replace `bot` by the main bot file name, if it's different from `bot`).
+Finally, start your bot with `node bot.js` (replace `bot` by the main bot file name, if it's different from `bot`).
