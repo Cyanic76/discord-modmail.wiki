@@ -74,6 +74,8 @@ Try **one** of the following:
 - Reinstall npm and node.
 If nothing works, make sure you ran these commands as admin or root. Else, check the related websites and issues below.
 
+If one command doesn't work, try the next one.
+
 Related:
 [1](https://github.com/JoshuaWise/better-sqlite3/blob/master/docs/troubleshooting.md)
 [2](https://github.com/lorencerri/quick.db/issues/200)
@@ -82,6 +84,7 @@ Related:
 [5](https://github.com/nodejs/node-gyp#installation)
 [#12](https://github.com/Cyanic76/discord-modmail/issues/12)
 [#14](https://github.com/Cyanic76/discord-modmail/issues/14)
+[#18](https://github.com/Cyanic76/discord-modmail/issues/18)
 
 ## Can't find your issue?
 
