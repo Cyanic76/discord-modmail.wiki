@@ -13,3 +13,5 @@ Also refer to the [README.md file](https://github.com/Cyanic76/discord-modmail#r
 ## Features coming soon
 - Block a user **for a certain time** ([#10](https://github.com/Cyanic76/discord-modmail/issues/10))
 - **Log ticket messages** ([#10](https://github.com/Cyanic76/discord-modmail/issues/10))
+- Add support for **slash commands** once discord.js support using them, which isn't currently the case as of 12.4.x.
+- Add **ticket counter reset command**.
