@@ -10,10 +10,6 @@
 - Logs (blocked, unblocked users, closed and opened tickets) ([Set your channel](https://github.com/Cyanic76/discord-modmail/blob/master/config.json#L3)).
 - [**NEW**] Add multiple roles in a single array ([Learn more](https://github.com/Cyanic76/discord-modmail/wiki/Installation)).
 
-## Beta
-
-- [**BETA**] Show a thread's participants in "Ticket closed" logs.
-
 ## Coming soon
 
 [Learn more](https://github.com/Cyanic76/discord-modmail/wiki/Planned-features) about planned features.
