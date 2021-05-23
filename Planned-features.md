@@ -21,3 +21,7 @@ Asked in: [#10](https://github.com/Cyanic76/discord-modmail/issues/10)
 # Reset ticket number
 
 Use a command anywhere to reset the ticket counter.
+
+# Show participants
+
+Use a command in a thread to show the thread's participants.
