@@ -1,26 +1,26 @@
-# discord-modmail features
+# Features
 
-This Discord.Js modmail has the following features.
+- Ticket number,
+- Anonymous reply,
+- Block users,
+- Put a thread on hold,
+- 10-seconds timeout before deleting a thread's channel,
+- Notify the author when pausing and unpausing a thread,
+- Display the thread author's User ID,
+- Logs (blocked, unblocked users, closed and opened tickets) ([Set your channel](https://github.com/Cyanic76/discord-modmail/blob/master/config.json#L3)).
+- [**NEW**] Add multiple roles in a single array ([Learn more](https://github.com/Cyanic76/discord-modmail/wiki/Installation)).
 
-- Ticket __number__,
-- Normal __and anonymous__ reply,
-- __Block & unblock__ users,
-- Put a thread __on hold__,
-- __10-seconds__ timeout before deleting channel after ending a thread.
-- __Notify the thread author__ when pausing, unpausing and closing a ticket.
-- Get the __User ID__
-- __Multiple moderator roles!__ If you have more than 1 role (like Mod and Support teams), you can now add all of them in an Array. Learn more [here](https://github.com/Cyanic76/discord-modmail/wiki/Installation).
-- __Logs!__ Your bot can now send the following logs to a [specific channel](https://github.com/Cyanic76/discord-modmail/blob/master/config.json#L3).
-    - Blocked users
-    - Closed tickets
-    - Opened tickets
-    - Unblocked users
+## Beta
 
-*When blocking or unblocking a user, they will NOT receive any message from the bot.*
+- [**BETA**] Show a thread's participants in "Ticket closed" logs.
+
+## Coming soon
+
+- [Learn more](https://github.com/Cyanic76/discord-modmail/wiki/Planned-features) about planned features.
 
 ## Commands
 
-| Name | Usage | Description |
+| Name | Ushttps://github.com/Cyanic76/discord-modmail/blob/master/config.json#L3age | Description |
 |-|-|-|
 |`areply`|`areply {content}`|Send an anonymous reply to the ticket author, like `Support Team > How can we help you today?`|
 |`block`|`block`|Block a user from the modmail|
