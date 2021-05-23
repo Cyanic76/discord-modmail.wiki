@@ -16,7 +16,7 @@
 
 ## Coming soon
 
-- [Learn more](https://github.com/Cyanic76/discord-modmail/wiki/Planned-features) about planned features.
+[Learn more](https://github.com/Cyanic76/discord-modmail/wiki/Planned-features) about planned features.
 
 ## Commands
 
