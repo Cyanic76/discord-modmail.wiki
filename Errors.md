@@ -8,6 +8,8 @@ Use `CTRL+F` shortcut to find what you are looking for, or `Find in page` if you
 
 For users who host their bot on GitHub and Heroku, this error is not recoverable: the `json.sqlite` file is in the **cache**. Your bot's cache gets cleared on every bot restart. *I'll add a JS file that uses mongoDB later.*
 
+Replit users seems to be also affected by this issue. Learn more [here](https://replit.com/talk/ask/Db-has-error/45701) and [there](https://replit.com/talk/ask/quickdb-data-lose-and-JSON-files/111777)
+
 ## Can't read property '...' of null
 
 Please [open a new issue](https://github.com/Cyanic76/discord-modmail/issues/new).
