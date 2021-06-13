@@ -2,7 +2,13 @@
 
 Use `CTRL+F` shortcut to find what you are looking for, or `Find in page` if you're using Chrome or Firefox on Android.
 
-## Can't read property 'send' of null
+## A new ticket is created on every single DM
+
+[Glitch](https://glitch.com) users are not affected by this issue.
+
+For users who host their bot on GitHub and Heroku, this error is not recoverable: the `json.sqlite` file is in the **cache**. Your bot's cache gets cleared on every bot restart. *I'll add a JS file that uses mongoDB later.*
+
+## Can't read property '...' of null
 
 Please [open a new issue](https://github.com/Cyanic76/discord-modmail/issues/new).
 
