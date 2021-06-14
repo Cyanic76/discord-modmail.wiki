@@ -2,6 +2,12 @@
 
 Use `CTRL+F` shortcut to find what you are looking for, or `Find in page` if you're using Chrome or Firefox on Android.
 
+## Can't find replit.js or bot.js
+
+If you're using **REPLIT**, [click here](https://github.com/Cyanic76/discord-modmail/wiki/Repl.it-users).
+
+If not, delete the `replit.js` file.
+
 ## A new ticket is created on every single DM
 
 [Glitch](https://glitch.com) users are not affected by this issue.
