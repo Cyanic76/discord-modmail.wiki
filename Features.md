@@ -16,7 +16,7 @@
 
 ## Commands
 
-| Name | Ushttps://github.com/Cyanic76/discord-modmail/blob/master/config.json#L3age | Description |
+| Name | Usage | Description |
 |-|-|-|
 |`areply`|`areply {content}`|Send an anonymous reply to the ticket author, like `Support Team > How can we help you today?`|
 |`block`|`block`|Block a user from the modmail|
