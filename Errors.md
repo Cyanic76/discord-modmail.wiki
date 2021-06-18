@@ -38,7 +38,9 @@ Make sure of the following:
 You may try to do the following:
 
 - Regenerate the **Bot** token.
-- Replace the `client.login(process.env.TOKEN)` line in the [bot.js](https://github.com/Cyanic76/discord-modmail/blob/master/bot.js) file by `client.login("YOUR_TOKEN_HERE")`, if it's the right token.
+- Find the process.env (it has a key symbol on glitch) file and paste the token on the **SAME LINE** as `TOKEN=`. For example: `TOKEN=My super secret token`.
+- Find the bot.js file (you can't miss it unless you're blind) and replace `client.login(process.env.TOKEN)` by `client.login("Your token here")` (don't forget to **REPLACE** `Your token here` by your bot's token and **don't delete the double quotes**.
+- Documentation coming soon for repl
 
 Related: [#8](https://github.com/Cyanic76/discord-modmail/issues/8)
 
