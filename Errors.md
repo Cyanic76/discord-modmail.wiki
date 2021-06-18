@@ -2,61 +2,9 @@
 
 Use `CTRL+F` shortcut to find what you are looking for, or `Find in page` if you're using Chrome or Firefox on Android.
 
-## Can't find replit.js or bot.js
+## Node or npm related
 
-If you're using **REPLIT**, [click here](https://github.com/Cyanic76/discord-modmail/wiki/Repl.it-users).
-
-If not, delete the `replit.js` file.
-
-## A new ticket is created on every single DM
-
-[Glitch](https://glitch.com) users are not affected by this issue.
-
-For users who host their bot on GitHub and Heroku, this error is not recoverable: the `json.sqlite` file is in the **cache**. Your bot's cache gets cleared on every bot restart. *I'll add a JS file that uses mongoDB later.*
-
-Replit users seems to be also affected by this issue. Learn more [here](https://replit.com/talk/ask/Db-has-error/45701) and [there](https://replit.com/talk/ask/quickdb-data-lose-and-JSON-files/111777)
-
-## Can't read property '...' of null
-
-Please [open a new issue](https://github.com/Cyanic76/discord-modmail/issues/new).
-
-Related:
-[#9](https://github.com/Cyanic76/discord-modmail/issues/9)
-[#13](https://github.com/Cyanic76/discord-modmail/issues/13)
-[#15](https://github.com/Cyanic76/discord-modmail/issues/15)
-[#18](https://github.com/Cyanic76/discord-modmail/issues/18)
-
-## Invalid token
-
-Discord's API says your token is invalid and your bot can not start?
-
-Make sure of the following:
-
-- You must put the token in the [process.env](https://github.com/Cyanic76/discord-modmail/blob/master/process.env) file right after `TOKEN=` and in the same line (1).
-- The token Discord has given you is the **Bot** token, not the Application token.
-
-You may try to do the following:
-
-- Regenerate the **Bot** token.
-- Find the process.env (it has a key symbol on glitch) file and paste the token on the **SAME LINE** as `TOKEN=`. For example: `TOKEN=My super secret token`.
-- Find the bot.js file (you can't miss it unless you're blind) and replace `client.login(process.env.TOKEN)` by `client.login("Your token here")` (don't forget to **REPLACE** `Your token here` by your bot's token and **don't delete the double quotes**.
-- [Repl.it users click here](https://github.com/Cyanic76/discord-modmail/wiki/Repl.it-users#set-the-token)
-
-Related: [#8](https://github.com/Cyanic76/discord-modmail/issues/8)
-
-## Bot doesn't delete or create channels
-
-Give Administrator permission to your bot.
-
-Related: [#4](https://github.com/Cyanic76/discord-modmail/issues/4)
-
-## MessageEmbed is not a constructor
-
-The required version for discord.js is 12.4.1. You can't run the bot on discord.js 11.x releases.
-
-Related: [#7](https://github.com/Cyanic76/discord-modmail/issues/7)
-
-## Could not locate binding files
+### Could not locate binding files
 
 Be sure to try starting your bot between every command, in case a solution works.
 
@@ -68,20 +16,14 @@ Related:
 [1](https://support.glitch.com/t/error-could-not-locate-the-bindings-file-using-quick-db/19643/14)
 [2](https://duckduckgo.com/?q=npm+quick.db+could+not+locate+binding+files)
 
-## Node can't find Python
+### Node can't find Python
 
 Related:
 [1](https://github.com/nodejs/node-gyp#installation)
 [2](https://duckduckgo.com/?q=Node-gyp+should+be+able+to+find+and+use+Python)
 [3](https://stackoverflow.com/questions/41758429/cant-find-python-executable-with-node-gyp-rebuild-when-installing-with-npm)
 
-## `await` not valid outside of `async` functions
-
-You have to add an `await` [here](https://github.com/Cyanic76/discord-modmail/blob/master/bot.js#L14).
-
-*This issue should now be fixed.*
-
-## `better-sqlite3` or `quick.db` can't be installed
+### `better-sqlite3` or `quick.db` can't be installed
 
 Try **one** of the following:
 - Remove `better-sqlite3` and `quick.db` folders from `node_modules` then run `npm install`.
@@ -103,6 +45,66 @@ Related:
 [#14](https://github.com/Cyanic76/discord-modmail/issues/14)
 [#18](https://github.com/Cyanic76/discord-modmail/issues/18)
 
-## Can't find your issue?
+## Bot-related problems
+
+### A new ticket is created on every single DM
+
+[Glitch](https://glitch.com) users are not affected by this issue.
+
+For users who host their bot on GitHub and Heroku, this error is not recoverable: the `json.sqlite` file is in the **cache**. Your bot's cache gets cleared on every bot restart. *I'll add a JS file that uses mongoDB later.*
+
+Replit users seems to be also affected by this issue. Learn more [here](https://replit.com/talk/ask/Db-has-error/45701) and [there](https://replit.com/talk/ask/quickdb-data-lose-and-JSON-files/111777)
+
+### Bot doesn't delete or create channels
+
+Give Administrator permission to your bot.
+
+Related: [#4](https://github.com/Cyanic76/discord-modmail/issues/4)
+
+## Other
+
+### Can't find replit.js or bot.js
+
+If you're using **REPLIT**, [click here](https://github.com/Cyanic76/discord-modmail/wiki/Repl.it-users).
+
+If not, delete the `replit.js` file.
+
+### Can't read property '...' of null
+
+Please [open a new issue](https://github.com/Cyanic76/discord-modmail/issues/new).
+
+Related:
+[#9](https://github.com/Cyanic76/discord-modmail/issues/9)
+[#13](https://github.com/Cyanic76/discord-modmail/issues/13)
+[#15](https://github.com/Cyanic76/discord-modmail/issues/15)
+[#18](https://github.com/Cyanic76/discord-modmail/issues/18)
+
+## User-generated problem
+
+### Invalid token
+
+Discord's API says your token is invalid and your bot can not start?
+
+Make sure of the following:
+
+- You must put the token in the [process.env](https://github.com/Cyanic76/discord-modmail/blob/master/process.env) file right after `TOKEN=` and in the same line (1).
+- The token Discord has given you is the **Bot** token, not the Application token.
+
+You may try to do the following:
+
+- Regenerate the **Bot** token.
+- Find the process.env (it has a key symbol on glitch) file and paste the token on the **SAME LINE** as `TOKEN=`. For example: `TOKEN=My super secret token`.
+- Find the bot.js file (you can't miss it unless you're blind) and replace `client.login(process.env.TOKEN)` by `client.login("Your token here")` (don't forget to **REPLACE** `Your token here` by your bot's token and **don't delete the double quotes**.
+- [Repl.it users click here](https://github.com/Cyanic76/discord-modmail/wiki/Repl.it-users#set-the-token)
+
+Related: [#8](https://github.com/Cyanic76/discord-modmail/issues/8)
+
+### MessageEmbed is not a constructor
+
+The required version for discord.js is 12.4.1. You can't run the bot on discord.js 11.x releases.
+
+Related: [#7](https://github.com/Cyanic76/discord-modmail/issues/7)
+
+## Still can't find your issue?
 
 Feel free to [open a new issue](https://github.com/Cyanic76/discord-modmail/issues/new) and report the problem.
