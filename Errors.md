@@ -2,6 +2,11 @@
 
 Use `CTRL+F` shortcut to find what you are looking for, or `Find in page` if you're using Chrome or Firefox on Android.
 
+- [Node or npm-related](https://github.com/Cyanic76/discord-modmail/wiki/Errors#node-or-npm-related): Can't install node or a package.
+- [Bot-related](https://github.com/Cyanic76/discord-modmail/wiki/Errors#bot-related-problems)
+- [Other](https://github.com/Cyanic76/discord-modmail/wiki/Errors#other)
+- [User-generated problems](https://github.com/Cyanic76/discord-modmail/wiki/Errors#other): Token errors, discord.js out of date.
+
 ## Node or npm related
 
 ### Could not locate binding files
