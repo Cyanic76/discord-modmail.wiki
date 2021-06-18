@@ -101,6 +101,7 @@ You may try to do the following:
 - Find the process.env (it has a key symbol on glitch) file and paste the token on the **SAME LINE** as `TOKEN=`. For example: `TOKEN=My super secret token`.
 - Find the bot.js file (you can't miss it unless you're blind) and replace `client.login(process.env.TOKEN)` by `client.login("Your token here")` (don't forget to **REPLACE** `Your token here` by your bot's token and **don't delete the double quotes**.
 - [Repl.it users click here](https://github.com/Cyanic76/discord-modmail/wiki/Repl.it-users#set-the-token)
+- [Create a new Application with a new bot](https://discordapp.com/developers/applications).
 
 Related: [#8](https://github.com/Cyanic76/discord-modmail/issues/8)
 
