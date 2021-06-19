@@ -1,6 +1,6 @@
 # Errors you can encounter
 
-Use `CTRL+F` shortcut to find what you are looking for, or `Find in page` if you're using Chrome or Firefox on Android.
+Use `CTRL+F` shortcut to find what you are looking for, or `Find in page` if you're using [Chrome](https://support.google.com/chrome/answer/95440?co=GENIE.Platform%3DAndroid] or [Firefox](https://support.mozilla.org/en-US/kb/how-use-find-page-firefox-android) on Android.
 
 - [Node or npm-related](https://github.com/Cyanic76/discord-modmail/wiki/Errors#node-or-npm-related): Can't install node or a package.
 - [Bot-related](https://github.com/Cyanic76/discord-modmail/wiki/Errors#bot-related-problems)
