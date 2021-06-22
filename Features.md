@@ -8,7 +8,8 @@
 - Notify the author when pausing and unpausing a thread,
 - Display the thread author's User ID,
 - Logs (blocked, unblocked users, closed and opened tickets) ([Set your channel](https://github.com/Cyanic76/discord-modmail/blob/master/config.json#L3)).
-- [**NEW**] Add multiple roles in a single array ([Learn more](https://github.com/Cyanic76/discord-modmail/wiki/Installation)).
+- Add multiple roles in a single array ([Learn more](https://github.com/Cyanic76/discord-modmail/wiki/Installation)).
+- [**NEW**] Close tickets and delete channels when a member leaves.
 
 ## Coming soon
 
