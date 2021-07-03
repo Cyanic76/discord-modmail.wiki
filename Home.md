@@ -2,6 +2,10 @@
 
 Welcome to the discord-modmail wiki! Here you will be able to learn more about this project's features, how to contribute and all other things.
 
+Before opening an issue, be sure to
+- search the issues.
+- read the whole wiki.
+
 ## Available pages:
 - [Home](https://github.com/Cyanic76/discord-modmail/wiki)
 - [Dependencies](https://github.com/Cyanic76/discord-modmail/wiki/Dependencies)
