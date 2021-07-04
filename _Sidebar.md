@@ -1,6 +1,7 @@
 **Discord.JS Modmail**
 
 - [Homepage](https://github.com/Cyanic76/discord-modmail/wiki)
+- [Contributing](https://github.com/Cyanic76/discord-modmail/wiki/Contributing)
 - [Installation](https://github.com/Cyanic76/discord-modmail/wiki/Installation)
   - [Dependencies](https://github.com/Cyanic76/discord-modmail/wiki/Dependencies)
 - For other hosts
