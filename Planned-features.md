@@ -10,9 +10,9 @@ Asked in [#10](https://github.com/Cyanic76/discord-modmail/issues/10)
 
 Use a command anywhere to reset the ticket counter.
 
-## Allow mods to open ticket with user.
+## Typing effect
 
-Asked in [#21](https://github.com/Cyanic76/discord-modmail/issues/21)
+Asked in [#28](https://github.com/Cyanic76/discord-modmail/issues/28)
 
 This may not be added because moderators could easily abuse this.
 
