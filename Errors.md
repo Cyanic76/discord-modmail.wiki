@@ -76,13 +76,14 @@ If not, delete the `replit.js` file.
 
 ### Can't read property '...' of null
 
-Please [open a new issue](https://github.com/Cyanic76/discord-modmail/issues/new).
+Click on the related links:
 
 Related:
 [#9](https://github.com/Cyanic76/discord-modmail/issues/9)
 [#13](https://github.com/Cyanic76/discord-modmail/issues/13)
 [#15](https://github.com/Cyanic76/discord-modmail/issues/15)
-[#18](https://github.com/Cyanic76/discord-modmail/issues/18)
+[#18](https://github.com/Cyanic76/discord-modmail/issues/18) and
+[this](https://duckduckgo.com/?t=ffab&q=can%27t+read+property+send+of+undefined+discord.js)
 
 ## User-generated problem
 
