@@ -89,6 +89,12 @@ Related:
 
 ## User-generated problem
 
+### Privileged intent provided is not enabled
+
+Related:
+[d.js #5123](https://github.com/discordjs/discord.js/issues/5123)
+[#40](https://github.com/Cyanic76/discord-modmail/issues/40)
+
 ### Invalid token
 
 Discord's API says your token is invalid and your bot can not start?
