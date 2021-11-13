@@ -1,5 +1,7 @@
 # Errors you can encounter
 
+I just wrote this because users who report issues on Discord are not helping anyone and don't seem to have any GitHub account. Users would usually look at the GitHub Issues to find if their problem has already been solved or to report a new one.
+
 Use `CTRL+F` shortcut to find what you are looking for, or the "Find in page" feature if you're using [Chrome](https://support.google.com/chrome/answer/95440?co=GENIE.Platform%3DAndroid) or [Firefox](https://support.mozilla.org/en-US/kb/how-use-find-page-firefox-android) on Android.
 
 - [Node or npm-related](https://github.com/Cyanic76/discord-modmail/wiki/Errors#node-or-npm-related): Can't install node or a package.
@@ -108,7 +110,7 @@ Related: [#8](https://github.com/Cyanic76/discord-modmail/issues/8)
 
 ### MessageEmbed is not a constructor
 
-The required version for discord.js is 12.4.1. You can't run the bot on discord.js 11.x releases.
+The required version for discord.js is [13.1.0](https://github.com/Cyanic76/discord-modmail/blob/master/package.json). You can't run the bot on discord.js 11.x releases.
 
 Related: [#7](https://github.com/Cyanic76/discord-modmail/issues/7)
 
