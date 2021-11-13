@@ -1,5 +1,7 @@
 # Repl.it users
 
+:warning: No support yet. Use something else instead smh
+
 As far as I know, repl.it uses a special database module.
 
 This modmail does not support it yet.
