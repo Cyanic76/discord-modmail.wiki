@@ -9,9 +9,8 @@ The following is a set of guidelines for contributing to my project. I'm trying 
 I've got my own Discord modmail bot for you to ask questions and get answers faster.
 
 - [Join my Discord server](https://discord.gg/zp8zF7Zx7y)
-  - Ask your question to [Dave](https://cyanic760.wordpress.com/2021/07/14/a-new-easier-better-way-to-get-support) (the modmail)
   - Use the `general` channel for general discussions, including showing your modmail customizations.
-  - [The rules](https://cyanic760.wordpress.com/2021/05/16/my-discord-server/) apply, even for a single question.
+  - [The rules](https://cyanic.tk/word/posts/1) apply, even for a single question.
 
 ## How do I contribute?
 
