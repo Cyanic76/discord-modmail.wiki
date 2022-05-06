@@ -6,9 +6,7 @@ The following is a set of guidelines for contributing to my project. I'm trying 
 
 ## I don't want or need to read all of this! I just have a question!
 
-I've got my own Discord modmail bot for you to ask questions and get answers faster.
-
-- You may only use GitHub Issues. Feel free to create a new one!
+You may only use GitHub Issues. Feel free to create a new one!
 
 ## How do I contribute?
 
