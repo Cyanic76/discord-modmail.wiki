@@ -1,5 +1,7 @@
 # MongoDB
 
+:warning: There's no support for mongoDB yet.
+
 ## Get your mongoDB URL
 
 Get the URL you use to log your bot in to your mongoDB database. You need to add a new line to `process.env` as follows:
