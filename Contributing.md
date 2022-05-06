@@ -27,7 +27,7 @@ I track bugs only using [GitHub Issues](https://guides.github.com/features/issue
 - **Use a clear and descriptive title**. Based on the content and comments on your issue, I may rename it to make it easier to look for.
 - **Describe the steps**. Provide as many details as possible.
 - **Provide a screenshot of the error or describe what happens.** When copy-pasting your error from your console, make sure to copy the WHOLE bug stack/log and to include the script line.
-  - The following syntax **must be used**: `![Image](Image URL)`
+  - If you want to add a screenshot instead, you must use the following Markdown syntax: `![Image](Image URL)`
 
 ### Suggesting enhancements
 
