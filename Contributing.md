@@ -8,15 +8,14 @@ The following is a set of guidelines for contributing to my project. I'm trying 
 
 I've got my own Discord modmail bot for you to ask questions and get answers faster.
 
-- [Join my Discord server](https://discord.gg/zp8zF7Zx7y)
-  - Use the `general` channel for general discussions, including showing your modmail customizations.
-  - [The rules](https://cyanic.tk/word/posts/1) apply, even for a single question.
+- You may only use GitHub Issues. Feel free to create a new one!
 
 ## How do I contribute?
 
 Notes: 
 1. **All meta issues will be closed without further replies** or comments.
 2. Other users may help you on my behalf. Be patient and respect them. *Thank you if you're doing that too!*
+3. All requests outside GitHub shall be ignored.
 
 ### Reporting bugs
 
@@ -53,13 +52,4 @@ Before creating enhancements suggestions:
 
 ### [Labels](https://github.com/Cyanic76/discord-modmail/labels)
 
-| Name | Description |
-| ---- | ----------- |
-| `answer in wiki` | The answer/fix to this issue/PR already exists in the [Wiki](https://github.com/Cyanic76/discord-modmail/wiki) |
-| `first issue` | You submitted a valid & non-stale issue/PR for the first time here! |
-| `make this issue in the right repo` | You found a bug/problem in a npm package but created the related issue in this repo. |
-| `stale` | Inactive for 2 weeks & 3 days. An issue that gets this label added to it loses all its other labels. |
-| `user` | Problem is between the chair and the desk. :eyes: |
-
-All other labels are self-explanatory.
-
+All labels are self-explanatory.
