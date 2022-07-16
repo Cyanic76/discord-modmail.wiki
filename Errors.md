@@ -32,7 +32,7 @@ Related:
 
 ### `better-sqlite3` or `quick.db` can't be installed
 
-Try only **one** of the following. If it doesn't work, try the next solution:
+Try only **one** of the following and **take the time to read the errors, if any**. If it doesn't work, try the next solution:
 - Remove `better-sqlite3` and `quick.db` folders from `node_modules` then run `npm install`.
 - Run `npm i better-sqlite3`.
 - Run `npm rebuild`.
