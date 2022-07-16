@@ -32,12 +32,12 @@ Related:
 
 ### `better-sqlite3` or `quick.db` can't be installed
 
-Try **one** of the following:
+Try only **one** of the following. If it doesn't work, try the next solution:
 - Remove `better-sqlite3` and `quick.db` folders from `node_modules` then run `npm install`.
+- Run `npm i better-sqlite3`.
 - Run `npm rebuild`.
 - Remove the entire `node_modules` folder and run `npm install`.
-- Update your node and npm versions.
-- Reinstall npm and node.
+- Update your node and npm versions: `npm i npm`.
 If nothing works, make sure you ran these commands as admin or root. Else, check the related websites and issues below.
 
 If one command doesn't work, try the next one.
@@ -70,12 +70,6 @@ Related: [#4](https://github.com/Cyanic76/discord-modmail/issues/4)
 
 ## Other
 
-### Can't find replit.js or bot.js
-
-If you're using **REPLIT**, [click here](https://github.com/Cyanic76/discord-modmail/wiki/Repl.it-users).
-
-If not, delete the `replit.js` file.
-
 ### Can't read property '...' of null
 
 Click on the related links:
@@ -101,22 +95,20 @@ Discord's API says your token is invalid and your bot can not start?
 
 Make sure of the following:
 
-- You must put the token in the [process.env](https://github.com/Cyanic76/discord-modmail/blob/master/process.env) file right after `TOKEN=` and in the same line (1).
-- The token Discord has given you is the **Bot** token, not the Application token.
+- You must put the token in the [config.json](https://github.com/Cyanic76/discord-modmail/blob/master/config.json).
+- The token you are using is the **Bot** token, not the Application token.
 
 You may try to do the following:
 
 - Regenerate the **Bot** token.
-- Find the process.env (it has a key symbol on glitch) file and paste the token on the **SAME LINE** as `TOKEN=`. For example: `TOKEN=My super secret token`.
-- Find the bot.js file (you can't miss it unless you're blind) and replace `client.login(process.env.TOKEN)` by `client.login("Your token here")` (don't forget to **REPLACE** `Your token here` by your bot's token and **don't delete the double quotes**.
+- Find the bot.js file (you can't miss it unless you're blind) and replace `client.login(config.token)` by `client.login("Your token here")` (don't forget to **REPLACE** `Your token here` by your bot's token and **do not remove the double quotes**.
 - [Repl.it users click here](https://github.com/Cyanic76/discord-modmail/wiki/Repl.it-users#set-the-token)
-- [Create a new Application with a new bot](https://discordapp.com/developers/applications).
 
 Related: [#8](https://github.com/Cyanic76/discord-modmail/issues/8)
 
 ### MessageEmbed is not a constructor
 
-The required version for discord.js is [13.1.0](https://github.com/Cyanic76/discord-modmail/blob/master/package.json). You can't run the bot on discord.js 11.x releases.
+The required version for discord.js is [13.8.1](https://github.com/Cyanic76/discord-modmail/blob/master/package.json). You can't run the bot on older discord.js releases. Update your discord.js version to the required one.
 
 Related: [#7](https://github.com/Cyanic76/discord-modmail/issues/7)
 
