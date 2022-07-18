@@ -2,12 +2,7 @@
 
 :warning: Applies to djs 12 and everyone using repl.it.
 
-:warning: **NO SUPPORT** for djs 12 or for repl.it users.
-
-If you are using repl.it, do the following before starting your bot:
-
-- Replace `bot.js` with `replit.js` [here](https://github.com/Cyanic76/discord-modmail/blob/master/package.json#L7) and [here](https://github.com/Cyanic76/discord-modmail/blob/master/package.json#L5).
-- Remove the `bot.js` file.
+:warning: **NO SUPPORT** for discord.js 12.x and older versions.
 
 Related: [#22](https://github.com/Cyanic76/discord-modmail/issues/22)
 
