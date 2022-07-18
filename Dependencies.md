@@ -13,4 +13,4 @@ If the versions are incorrect, feel free to check the [Releases](https://github.
 
 Check for updates by running the `npm i` command.
 
-Check [this gist] related to the new discord.js 14.x `GatewayIntentBits` as well.
+Check [this gist](https://gist.github.com/Cyanic76/d62a59bb87c54bccfa4b4ce1b66f0dfb) related to the new discord.js 14.x `GatewayIntentBits` as well.
