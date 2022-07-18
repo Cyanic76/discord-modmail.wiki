@@ -6,7 +6,8 @@
 - Display the thread author's User ID,
 - Logs (closed and opened tickets) ([Set your channel](https://github.com/Cyanic76/discord-modmail/blob/master/config.json#L3)).
 - Add multiple roles in a single array ([Learn more](https://github.com/Cyanic76/discord-modmail/wiki/Installation)).
-- [**NEW**] Close tickets and delete channels when a member leaves.
+- Close tickets and delete channels when a member leaves.
+- [**NEW**] Prevent timed out users from using the modmail.
 
 ## Coming soon
 
