@@ -16,3 +16,9 @@ Also refer to the [README.md file](https://github.com/Cyanic76/discord-modmail#r
 
 ## Features coming soon
 Learn more [here](https://github.com/Cyanic76/discord-modmail/wiki/Planned-features)
+
+## Supported versions
+| Host | Discord.JS | Modmail |
+|-|-|-|
+| Any | 13.x, 14.x | 1.2.1 and higher |
+| Replit | 14.1.1 | Latest only |
